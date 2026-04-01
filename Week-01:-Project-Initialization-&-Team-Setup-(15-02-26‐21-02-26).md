@@ -18,3 +18,5 @@ Research crime datasets and define key modules of the system such as data prepro
 ###Guide Interaction
 
 Discussed the project idea with the guide and received suggestions to focus on data visualization and crime trend analysis.
+
+---
