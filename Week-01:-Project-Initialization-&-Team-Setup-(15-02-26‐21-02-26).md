@@ -2,6 +2,8 @@
 Week 01: Project Initialization & Team Setup
 
 Date: 15/02/2026 - 21/02/2026
+
+
 #Activities Completed
 
 Studied the project idea of Crime Rate Dashboard and understood the importance of analyzing crime statistics using data visualization techniques. Explored existing crime analysis systems and online dashboards used by law enforcement agencies. Identified the need for transforming raw crime data into visual insights using charts and graphs.
